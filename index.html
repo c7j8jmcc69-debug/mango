@@ -353,11 +353,12 @@ footer nav { display: flex; gap: 20px; margin-left: auto; } footer a { color: va
 .shots figure{margin:0;scroll-snap-align:start}
 .shots img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:var(--shadow)}
 .nfg>.nf.lead{max-width:none;margin:0;font-size:inherit}
-.thx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,240px);gap:48px;align-items:center}
+.thx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,270px);gap:40px;align-items:center}
 .thx-copy{position:relative}.thx-copy .sub{margin-bottom:14px}.thx-copy .sub b{color:var(--text);font-weight:600}
 .thx-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:22px 0 0}
-.thx img{position:relative;display:block;width:100%;height:auto;border-radius:22px;box-shadow:var(--shadow)}
-@media(max-width:720px){.thx{grid-template-columns:minmax(0,1fr);gap:28px}.thx img{max-width:220px}}
+/* Whole phone, cut out by an alpha mask like the hero, so no box shows on the light or dark card. */
+.thx img{position:relative;display:block;width:100%;height:auto;-webkit-mask:url(img/2.0-09-feedback-mask.png) center/100% 100% no-repeat;mask:url(img/2.0-09-feedback-mask.png) center/100% 100% no-repeat}
+@media(max-width:720px){.thx{grid-template-columns:minmax(0,1fr);gap:28px}.thx img{max-width:250px;margin:0 auto}}
 /* Partner: BUNCH */
 #partner .duo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 @media(max-width:860px){#partner .duo{grid-template-columns:minmax(0,1fr)}}
@@ -468,7 +469,7 @@ footer nav { display: flex; gap: 20px; margin-left: auto; } footer a { color: va
     <p class="sub">Got an idea, or something that isn't right? Tap <b>Settings › Send feedback</b> in the app, or email us. It comes straight to us, and we read every message.</p>
     <p class="thx-cta"><a class="pill" href="mailto:lixcab@icloud.com?subject=Mango%20Pro%20feedback">Email us</a><a href="support.html">Help and answers</a></p>
    </div>
-   <img src="img/2.0-09-feedback.jpg" width="284" height="500" loading="lazy" alt="Mango Pro's Send feedback screen on iPhone: what you were trying to do, how it went and which part of Mango">
+   <img src="img/2.0-09-feedback-phone.jpg" width="260" height="485" loading="lazy" alt="Mango Pro's Send feedback screen on iPhone: what you were trying to do, how it went and which part of Mango">
   </div>
  </div>
 </section>
