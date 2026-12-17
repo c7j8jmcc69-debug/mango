@@ -280,12 +280,9 @@ footer nav { display: flex; gap: 20px; margin-left: auto; } footer a { color: va
 .vital em{font-style:normal;font-size:14px;font-weight:600;color:var(--mango)}
 /* 3. more contrast: night bands and a mango accent */
 .pill{background:var(--mango);color:var(--mango-ink) !important}
-.night{background:var(--night);--canvas:#1E1C18;--surface:#25221D;--yellow:#E2C47A;--accent:#E7CC88;--offwhite:#3A362E;--trim:#8A8472;--todayrow:#3D3626;--text:#F5F2EA;--text2:#B5AE9A;--sep:#3A362E;--ink:#1E1C18;--shadow:0 10px 24px rgba(0,0,0,.4),0 2px 6px rgba(0,0,0,.3);color:var(--text)}
-.night h2 em{color:var(--mango)}
-.night .kicker{color:var(--mango)}
+/* Owner, 17 Dec 2026: the black night bands didn't blend; now a soft warm band in the page's own palette (light and dark). */
+.night{background:color-mix(in srgb, var(--yellow) 16%, var(--canvas))}
 .night .chip.pri{background:var(--mango);color:var(--mango-ink)}
-:root[data-theme="dark"] .night{--night:#0D0C0A}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .night{--night:#0D0C0A}}
 
 .newsec{background:color-mix(in srgb,var(--yellow) 22%,var(--canvas))}
 .newsec .kicker,.newsec h2 em{color:var(--accent)}
@@ -307,10 +304,11 @@ footer nav { display: flex; gap: 20px; margin-left: auto; } footer a { color: va
 .works{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:18px;font-size:14px;color:var(--text2)}
 .works b{font-weight:600;color:var(--text)}
 .works i{font-style:normal;color:var(--trim)}
-.mbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;display:none;align-items:center;gap:12px;padding:10px 10px 10px 14px;border-radius:20px;background:#1C1A16;color:#F5F2EA;box-shadow:0 12px 30px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .35s var(--ease)}
+/* Bottom bar on phones: light and frosted like the header (owner: the black bar didn't blend). */
+.mbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;display:none;align-items:center;gap:12px;padding:10px 10px 10px 14px;border-radius:20px;background:color-mix(in srgb, var(--surface) 86%, transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border:1px solid var(--sep);color:var(--text);box-shadow:var(--shadow);transform:translateY(140%);transition:transform .35s var(--ease)}
 .mbar.on{transform:none}
 .mbar img{width:36px;height:36px;border-radius:9px}
-.mbar div{flex:1;min-width:0;font-size:13px;line-height:1.3;color:#CFC8B6}.mbar div b{display:block;font-size:15px;color:#F5F2EA}
+.mbar div{flex:1;min-width:0;font-size:13px;line-height:1.3;color:var(--text2)}.mbar div b{display:block;font-size:15px;color:var(--text)}
 .mbar a{flex:none;height:42px;padding:0 18px;border-radius:21px;display:inline-flex;align-items:center;background:var(--mango);color:var(--mango-ink);font-weight:700;text-decoration:none}
 @media(max-width:860px){.mbar{display:flex}footer{padding-bottom:110px}}
 .permo{display:block;margin-top:6px}
