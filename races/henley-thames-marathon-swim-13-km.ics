@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mango Pro//Race dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:henley-thames-marathon-swim-13-km-0@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Start your Henley Thames Marathon plan (16 weeks)
+URL:https://mango-pro.app/races/henley-thames-marathon-swim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:henley-thames-marathon-swim-13-km-1@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Build phase starts
+URL:https://mango-pro.app/races/henley-thames-marathon-swim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:henley-thames-marathon-swim-13-km-2@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Peak phase starts
+URL:https://mango-pro.app/races/henley-thames-marathon-swim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:henley-thames-marathon-swim-13-km-3@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Taper starts: ease off
+URL:https://mango-pro.app/races/henley-thames-marathon-swim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:henley-thames-marathon-swim-13-km-4@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Henley Thames Marathon\, 13 km
+URL:https://mango-pro.app/races/henley-thames-marathon-swim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

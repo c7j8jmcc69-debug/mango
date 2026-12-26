@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mango Pro//Race dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:london-triathlon-sprint-0@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Start your London Triathlon plan (10 weeks)
+URL:https://mango-pro.app/races/london-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:london-triathlon-sprint-1@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Build phase starts
+URL:https://mango-pro.app/races/london-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:london-triathlon-sprint-2@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Peak phase starts
+URL:https://mango-pro.app/races/london-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:london-triathlon-sprint-3@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Taper starts: ease off
+URL:https://mango-pro.app/races/london-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:london-triathlon-sprint-4@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:London Triathlon\, Sprint (check your day with the organiser)
+URL:https://mango-pro.app/races/london-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

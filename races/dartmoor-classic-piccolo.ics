@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mango Pro//Race dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dartmoor-classic-piccolo-0@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Start your Dartmoor Classic plan (12 weeks)
+URL:https://mango-pro.app/races/dartmoor-classic.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dartmoor-classic-piccolo-1@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Build phase starts
+URL:https://mango-pro.app/races/dartmoor-classic.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dartmoor-classic-piccolo-2@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Peak phase starts
+URL:https://mango-pro.app/races/dartmoor-classic.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dartmoor-classic-piccolo-3@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Taper starts: ease off
+URL:https://mango-pro.app/races/dartmoor-classic.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dartmoor-classic-piccolo-4@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Dartmoor Classic\, Piccolo
+URL:https://mango-pro.app/races/dartmoor-classic.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

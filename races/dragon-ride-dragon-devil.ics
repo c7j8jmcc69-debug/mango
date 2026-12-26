@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mango Pro//Race dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dragon-ride-dragon-devil-0@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Start your Dragon Ride plan (16 weeks)
+URL:https://mango-pro.app/races/dragon-ride.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ride-dragon-devil-1@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Build phase starts
+URL:https://mango-pro.app/races/dragon-ride.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ride-dragon-devil-2@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Peak phase starts
+URL:https://mango-pro.app/races/dragon-ride.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ride-dragon-devil-3@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Taper starts: ease off
+URL:https://mango-pro.app/races/dragon-ride.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-ride-dragon-devil-4@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Dragon Ride\, Dragon Devil
+URL:https://mango-pro.app/races/dragon-ride.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

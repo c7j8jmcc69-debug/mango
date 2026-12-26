@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mango Pro//Race dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:hever-castle-triathlon-gauntlet-0@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Start your Hever Castle Triathlon plan (16 weeks)
+URL:https://mango-pro.app/races/hever-castle-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hever-castle-triathlon-gauntlet-1@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Build phase starts
+URL:https://mango-pro.app/races/hever-castle-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hever-castle-triathlon-gauntlet-2@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Peak phase starts
+URL:https://mango-pro.app/races/hever-castle-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hever-castle-triathlon-gauntlet-3@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Taper starts: ease off
+URL:https://mango-pro.app/races/hever-castle-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hever-castle-triathlon-gauntlet-4@mango-pro.app
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Hever Castle Triathlon\, Gauntlet
+URL:https://mango-pro.app/races/hever-castle-triathlon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
