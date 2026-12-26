@@ -18,3 +18,21 @@ a { color: var(--accent); }
 .card { background: var(--surface); border-radius: 22px; padding: 18px 22px; margin: 20px 0; box-shadow: var(--shadow); }
 nav { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--sep); display: flex; gap: 20px; font-size: 15px; }
 nav a { color: var(--text2); }
+
+/* Contact form (support page) */
+#contact { scroll-margin-top: 24px; }
+#contact h2 { margin: 4px 0 12px; }
+#contact label { display: block; font-weight: 600; margin: 14px 0 6px; }
+#contact label .muted { font-weight: 400; }
+#contact textarea, #contact input { display: block; width: 100%; font: inherit; color: var(--text); background: var(--canvas);
+  border: 1px solid var(--text2); border-radius: 12px; padding: 10px 14px; }
+#contact textarea { resize: vertical; min-height: 120px; }
+#contact :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+#contact button { font: inherit; font-weight: 700; color: #2E2A20; background: var(--yellow); border: 0; border-radius: 22px;
+  min-height: 44px; padding: 0 22px; margin-top: 18px; cursor: pointer; }
+#contact button:disabled { opacity: .6; cursor: default; }
+#contact .hp { position: absolute; left: -9999px; }
+#c-status { margin: 12px 0 0; font-weight: 600; }
+#c-status:empty { display: none; }
+#c-status.bad { color: #A3321F; }
+@media (prefers-color-scheme: dark) { #c-status.bad { color: #F0A090; } }

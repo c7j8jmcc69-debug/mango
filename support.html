@@ -12,7 +12,19 @@
 <body><main>
 <header><img src="icon.png" alt=""><a href="index.html">Mango Pro</a></header>
 <h1>Support</h1>
-<p>Questions, bugs or ideas? We'd love to hear from you. In the app, tap <strong>Settings › Send feedback</strong>, or email <a href="mailto:lixcab@icloud.com">lixcab@icloud.com</a>. We read every message and usually reply within two working days. Thank you: so much of Mango Pro 2.0 came from your feedback.</p>
+<p>Questions, bugs or ideas? We'd love to hear from you. Send us a message below, or in the app tap <strong>Settings › Send feedback</strong>. We read every message and usually reply within two working days. Thank you: so much of Mango Pro 2.0 came from your feedback.</p>
+
+<form id="contact" class="card" action="mailto:lixcab@icloud.com" method="post" enctype="text/plain" aria-labelledby="contact-title">
+<h2 id="contact-title">Send us a message</h2>
+<label for="c-message">Your message</label>
+<textarea id="c-message" name="message" rows="5" maxlength="4000" required></textarea>
+<label for="c-email">Your email <span class="muted">(optional, so we can reply)</span></label>
+<input id="c-email" name="email" type="email" maxlength="254" autocomplete="email" aria-describedby="c-privacy">
+<div class="hp" aria-hidden="true"><label for="c-website">Leave this empty</label><input id="c-website" name="website" tabindex="-1" autocomplete="off"></div>
+<button type="submit">Send message</button>
+<p id="c-status" role="status"></p>
+<p id="c-privacy" class="muted">We use this only to reply and to improve Mango Pro. See our <a href="privacy.html#feedback">privacy policy</a>. Prefer email? Write to <a href="mailto:lixcab@icloud.com">lixcab@icloud.com</a>.</p>
+</form>
 
 <h2>Why did today's workout change?</h2>
 <p>Mango adjusts your plan when something changes: a missed session, a low readiness reading in the morning, or a change to your events, weekly hours or long-session days. When today's session changes, Today shows a short note saying why. Settings › How your plan is built explains the whole plan.</p>
@@ -62,5 +74,36 @@
 <p>Everything is stored on your iPhone. Deleting the app removes all of it. Rides already on your intervals.icu calendar stay there until you delete them in intervals.icu. Disconnecting Garmin in Settings removes Mango's upcoming workouts from your Garmin Connect calendar.</p>
 
 <nav><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a></nav>
-</main></body>
+</main>
+<script>
+// Sends the message to the same service as the app's Send feedback. Without JavaScript, the form opens an email instead.
+(() => {
+  const form = document.getElementById("contact"), status = document.getElementById("c-status"), button = form.querySelector("button");
+  const say = (text, bad) => { status.textContent = text; status.className = bad ? "bad" : "good"; };
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const message = form.message.value.trim(), email = form.email.value.trim();
+    if (!message) { say("Write a message first.", true); form.message.focus(); return; }
+    button.disabled = true;
+    say("Sending…");
+    try {
+      const r = await fetch("https://mango-feedback.mango-feedback.workers.dev/v1/feedback", {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ app: "mango", area: "Website", message, email: email || null, website: form.website.value }),
+      });
+      if (r.ok) {
+        form.reset();
+        say(email ? "Thank you, we've got it. We usually reply within two working days." : "Thank you, we've got it. You didn't leave an email, so we can't reply.");
+      } else {
+        const { error } = await r.json().catch(() => ({}));
+        say((error || "That didn't send.") + " Your message is still here. You can also email us at lixcab@icloud.com.", true);
+      }
+    } catch {
+      say("That didn't send. Check your connection and try again, or email us at lixcab@icloud.com. Your message is still here.", true);
+    }
+    button.disabled = false;
+  });
+})();
+</script>
+</body>
 </html>
