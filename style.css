@@ -36,3 +36,15 @@ nav a { color: var(--text2); }
 #c-status:empty { display: none; }
 #c-status.bad { color: #A3321F; }
 @media (prefers-color-scheme: dark) { #c-status.bad { color: #F0A090; } }
+
+/* Mango design system, 2.6 (28 Dec 2026): text 34 22 17 15 13, spaces 4 8 12 16 24, corners 22 card, 14 box, 6 mark; buttons are
+   capsules, honey for the main one. `main` outranks the pages' own .cta rule. */
+header img { border-radius: 6px; }
+header a, h3 { font-size: 17px; font-weight: 600; letter-spacing: 0; }
+h2 { font-weight: 700; letter-spacing: -.01em; }
+main small { font-size: 13px; color: var(--text2); }
+.card { padding: 16px; margin: 16px 0; }
+main .cta, #contact button { display: inline-flex; align-items: center; min-height: 52px; padding: 8px 24px; border-radius: 999px;
+  background: var(--yellow); color: #2E2A20; font-size: 17px; font-weight: 600; }
+main .cta { margin: 8px 0; }
+#contact textarea, #contact input { border-radius: 14px; padding: 12px 16px; }
